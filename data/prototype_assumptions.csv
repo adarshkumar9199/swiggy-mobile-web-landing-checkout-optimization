@@ -1,0 +1,11 @@
+metric,value,unit,status,notes
+monthly_sessions,11240000,sessions/month,illustrative_assumption,Not verified Swiggy traffic
+baseline_conversion_rate,2.10,percent,illustrative_assumption,Scenario input only
+example_target_conversion_rate,2.90,percent,scenario_target,Slider value in example scenario; not an achieved result
+assumed_average_order_value,340,INR/order,illustrative_assumption,Scenario input only
+incremental_orders_at_example_target,89920,orders/month,calculated,Scenario output at 2.90 percent target CVR
+incremental_gmv_at_example_target,30572800,INR/month,calculated,GMV only; not profit or measured impact
+example_item_subtotal,199,INR,fictional_wireframe_content,Illustrative screen content only
+example_fees,34,INR,fictional_wireframe_content,Illustrative screen content only
+example_offer,75,INR,fictional_wireframe_content,Illustrative screen content only
+example_payable_total,158,INR,calculated_wireframe_example,199 plus 34 minus 75; not a live offer
