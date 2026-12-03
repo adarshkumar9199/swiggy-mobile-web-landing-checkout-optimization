@@ -1,50 +1,43 @@
 # Swiggy Mobile Web Landing Page & Checkout Optimization
 
-**Prepared by:** Adarsh Kumar  
-**Portfolio area:** Product Growth, UX/CRO, and Experimentation  
-**Surface studied:** Swiggy mobile web (`m.swiggy.com`)
+**Portfolio area:** Product Growth, UX/CRO and Experimentation  
+**Project type:** Independent front-end prototype  
+**Surface studied:** Swiggy mobile web (m.swiggy.com)
 
 ## Project overview
 
-This independent portfolio case study explores how a mobile food-delivery landing page and checkout flow could be made easier to understand and complete. It uses a heuristic UX teardown, a conceptual before/after mobile wireframe, a conversion scenario calculator, and a proposed A/B testing plan.
+This is a focused mobile UX prototype exploring how a food-ordering landing page and checkout journey could reduce uncertainty and unnecessary effort. It is deliberately separate from the broader **Swiggy Digital Marketing & CRO Audit** project.
 
-The prototype focuses on four areas:
+The prototype focuses on four connected design questions:
+1. Can a customer discover the menu without unnecessary entry interruption?
+2. Does the landing page continue the campaign or offer message?
+3. Can the customer understand the complete payable amount before checkout?
+4. Can address and payment steps be made easier to complete?
 
-1. **Landing-page entry:** reduce visual interruption from app prompts and make delivery-area discovery easier.
-2. **Campaign message match:** carry the offer or campaign promise from an ad into the landing-page experience.
-3. **Cart transparency:** show discounts, taxes, packaging/platform charges, and the payable total before the user commits.
-4. **Address and payment:** explore a shorter address flow and quicker UPI payment choices.
+## Explore the project
 
-## Interactive prototype
+- [Open interactive mobile prototype](index.html)
+- [Read product insights and experiment plan](PRODUCT_READOUT.md)
 
-Open [`index.html`](./index.html) in a browser. It includes:
+## Interactive features
 
-- A conceptual mobile wireframe toggle showing a control concept and an optimized variant.
-- A CVR scenario slider that estimates incremental orders and GMV from editable conversion assumptions.
-- A proposed A/B experiment matrix with primary metrics and guardrails.
+- Toggle between a conceptual control screen and a proposed variant.
+- Review UX notes explaining the design changes.
+- Adjust a target CVR slider to explore modelled incremental orders and GMV.
+- Review a proposed A/B testing matrix with primary metrics and guardrails.
 
-## Illustrative scenario assumptions — not Swiggy internal data
+## Scenario assumptions — not Swiggy internal data
 
-The figures shown in the dashboard and tables (including mobile-session volume, bounce and abandonment rates, LCP, funnel conversion rates, offer values, average order value, sample sizes, and projected order/GMV changes) are **illustrative assumptions created for this case study**. They have not been verified using Swiggy's internal analytics, production experiments, or a validated third-party dataset.
+The calculator uses 11.24 million assumed monthly sessions, a 2.10% assumed baseline CVR, an adjustable target CVR and an assumed ₹340 average order value. At a 2.90% target CVR, the scenario produces 89,920 incremental orders and approximately ₹3.06 crore incremental GMV per month.
 
-Accordingly:
+These are illustrative calculations, not measured conversion lift or actual Swiggy business outcomes. GMV is not profit. The example address, offer and payable amount in the wireframe are fictional interface content, not live Swiggy pricing or promotions.
 
-- The “control” screen is a conceptual representation of possible friction points, not a claim that it exactly reproduces Swiggy's current live interface.
-- The “variant” is a proposed design direction, not a deployed product change.
-- The CVR lift, incremental orders, and GMV are modelled scenarios, not measured results or business impact delivered to Swiggy.
-- The A/B test sample sizes, durations, KPI targets, and guardrails are proposed planning assumptions that would need statistical and operational validation.
+## Files
 
-The purpose of the project is to demonstrate structured product thinking and experimentation design. Any real implementation should begin by validating the hypotheses with current product research, accessibility checks, analytics instrumentation, and controlled experiments.
-
-## Suggested evaluation metrics
-
-- Landing-page bounce / menu-view rate
-- Campaign landing-page engagement and offer redemption
-- Cart-to-checkout progression
-- Checkout completion rate
-- Payment success rate
-- Average order value and contribution margin
-- Web-to-app migration and app-install rate as guardrails
+| File | Purpose |
+|---|---|
+| index.html | Responsive front-end prototype with before/after toggle, scenario slider and experiment matrix |
+| PRODUCT_READOUT.md | UX rationale, design decisions, scenario maths, experiment plan, limitations and interview explanation |
 
 ## Tech used
 
@@ -52,6 +45,6 @@ The purpose of the project is to demonstrate structured product thinking and exp
 - CSS
 - Vanilla JavaScript
 
-## Disclaimer
+## Limitations and disclaimer
 
-This is an independent, educational portfolio project and is not affiliated with, endorsed by, or commissioned by Swiggy. Swiggy is referenced only as the subject of the UX case study.
+This is an independent educational project and is not commissioned by, affiliated with or endorsed by Swiggy. The control screen is conceptual and does not claim to reproduce the live product. The proposed variant is not deployed. No backend, live menu, location API, coupon service, address API or payment gateway is connected. All figures are illustrative assumptions and no experiment has been conducted. A real release would require usability testing, accessibility checks, first-party analytics, engineering and operational validation.
