@@ -37,7 +37,7 @@ These are illustrative calculations, not measured conversion lift or actual Swig
 | File | Purpose |
 |---|---|
 | index.html | Responsive front-end prototype with before/after toggle, scenario slider and experiment matrix |
-| PRODUCT_READOUT.md | UX rationale, design decisions, scenario maths, experiment plan, limitations and interview explanation |
+| PRODUCT_READOUT.md | UX rationale, design decisions, scenario maths, experiment plan, limitations and interview explanation |\n| data/prototype_assumptions.csv | Structured scenario inputs and fictional wireframe values with explicit status labels |\n| data/experiment_plan.csv | Structured UX experiment hypotheses, metrics and guardrails |
 
 ## Tech used
 
