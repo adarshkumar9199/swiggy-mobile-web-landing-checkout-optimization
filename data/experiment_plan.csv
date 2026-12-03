@@ -1,0 +1,6 @@
+experiment_id,screen_area,hypothesis,proposed_change,primary_metric,guardrail,status
+EXP-01,Entry,A compact prompt may reduce interruption,Use dismissible app prompt and clear location discovery,Landing-to-menu rate,Web-to-app migration,Proposed only
+EXP-02,Campaign,Relevant campaign context may improve engagement,Carry campaign offer context into landing header,Offer click-through and menu views,Bounce and order quality,Proposed only
+EXP-03,Cart,Upfront payable breakdown may reduce uncertainty,Show subtotal fees discounts and final payable total,Cart-to-checkout rate,Contribution margin per order,Proposed only
+EXP-04,Address,Simpler address input may reduce checkout effort,Test shorter address selection flow,Address completion,Delivery address error rate,Proposed only
+EXP-05,Payment,Clearer UPI handoff may improve payment completion,Test simplified UPI continuation action,Payment success rate,Payment failures and refunds,Proposed only
